@@ -1,0 +1,634 @@
+/* assets/css/style.css */
+
+/* Базовые сбросы */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Arial', sans-serif;
+    line-height: 1.6;
+    background: linear-gradient(135deg, #1a1a1a 0%, #2d2d2d 100%);
+    color: #e0e0e0;
+    min-height: 100vh;
+}
+
+/* Контейнер */
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+.admin-panel {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+    margin-top: 2rem;
+}
+
+.admin-section {
+    background: rgba(45, 45, 45, 0.8);
+    padding: 2rem;
+    border-radius: 10px;
+    border: 1px solid #333;
+    text-align: center;
+}
+
+.admin-button {
+    display: inline-block;
+    background: linear-gradient(135deg, #3498db 0%, #2980b9 100%);
+    color: white;
+    padding: 1rem 2rem;
+    text-decoration: none;
+    border-radius: 8px;
+    margin-top: 1rem;
+    transition: all 0.3s ease;
+}
+
+.admin-button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(52, 152, 219, 0.3);
+}
+
+.auth-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 3rem;
+    margin-top: 2rem;
+}
+
+.auth-form {
+    background: rgba(45, 45, 45, 0.8);
+    padding: 2rem;
+    border-radius: 10px;
+    border: 1px solid #333;
+}
+/* Шапка */
+header {
+    background: rgba(45, 45, 45, 0.95);
+    backdrop-filter: blur(10px);
+    padding: 1rem 0;
+    border-bottom: 2px solid #e67e22;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.logo h1 {
+    text-align: center;
+    color: #e67e22;
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+}
+
+/* Основная навигация */
+.main-nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 1.5rem;
+    flex-wrap: wrap;
+}
+
+.main-nav a {
+    color: #e0e0e0;
+    text-decoration: none;
+    padding: 0.8rem 1.5rem;
+    border: 2px solid #444;
+    border-radius: 25px;
+    transition: all 0.3s ease;
+    font-weight: bold;
+    background: rgba(255, 255, 255, 0.1);
+}
+
+.main-nav a:hover {
+    background-color: #e67e22;
+    border-color: #e67e22;
+    color: #1a1a1a;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(230, 126, 34, 0.3);
+}
+
+/* Основной контент */
+.main-content {
+    padding: 3rem 0;
+}
+
+/* Герой секция */
+.hero {
+    text-align: center;
+    padding: 4rem 0;
+    background: linear-gradient(135deg, rgba(230, 126, 34, 0.1) 0%, rgba(52, 152, 219, 0.1) 100%);
+    border-radius: 20px;
+    margin-bottom: 3rem;
+    border: 1px solid #333;
+}
+
+.hero h2 {
+    font-size: 3rem;
+    color: #e67e22;
+    margin-bottom: 1rem;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+}
+
+.hero p {
+    font-size: 1.3rem;
+    color: #b0b0b0;
+    margin-bottom: 2rem;
+}
+
+.cta-button {
+    display: inline-block;
+    background: linear-gradient(135deg, #e67e22 0%, #d35400 100%);
+    color: white;
+    padding: 1rem 2.5rem;
+    text-decoration: none;
+    border-radius: 50px;
+    font-weight: bold;
+    font-size: 1.1rem;
+    transition: all 0.3s ease;
+    border: none;
+    cursor: pointer;
+    box-shadow: 0 4px 15px rgba(230, 126, 34, 0.3);
+}
+
+.cta-button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 20px rgba(230, 126, 34, 0.5);
+    background: linear-gradient(135deg, #d35400 0%, #e67e22 100%);
+}
+
+/* Секция преимуществ */
+.advantages {
+    margin: 4rem 0;
+}
+
+.advantages h2 {
+    text-align: center;
+    font-size: 2.5rem;
+    color: #e67e22;
+    margin-bottom: 3rem;
+}
+
+.advantages-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 2rem;
+}
+
+.advantage-card {
+    background: rgba(45, 45, 45, 0.8);
+    padding: 2rem;
+    border-radius: 15px;
+    text-align: center;
+    border: 1px solid #333;
+    transition: all 0.3s ease;
+    backdrop-filter: blur(10px);
+}
+
+.advantage-card:hover {
+    transform: translateY(-5px);
+    border-color: #e67e22;
+    box-shadow: 0 8px 25px rgba(230, 126, 34, 0.2);
+}
+
+.advantage-card h3 {
+    color: #e67e22;
+    font-size: 1.5rem;
+    margin-bottom: 1rem;
+}
+
+.advantage-card p {
+    color: #b0b0b0;
+    line-height: 1.6;
+}
+
+/* Быстрые ссылки */
+.quick-links {
+    margin: 4rem 0;
+    text-align: center;
+}
+
+.quick-links h2 {
+    font-size: 2.5rem;
+    color: #e67e22;
+    margin-bottom: 2rem;
+}
+
+.links-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 1rem;
+}
+
+.quick-link {
+    display: block;
+    background: rgba(230, 126, 34, 0.1);
+    color: #e67e22;
+    padding: 1rem;
+    text-decoration: none;
+    border-radius: 10px;
+    border: 2px solid #e67e22;
+    transition: all 0.3s ease;
+    font-weight: bold;
+}
+
+.quick-link:hover {
+    background: #e67e22;
+    color: #1a1a1a;
+    transform: translateY(-2px);
+}
+
+/* Подвал */
+.footer {
+    background: rgba(45, 45, 45, 0.95);
+    border-top: 2px solid #e67e22;
+    margin-top: 4rem;
+    padding: 2rem 0 0;
+}
+
+.footer-content {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 2rem;
+    margin-bottom: 2rem;
+}
+
+.footer-section h3 {
+    color: #e67e22;
+    margin-bottom: 1rem;
+    font-size: 1.2rem;
+}
+
+.footer-section p, .footer-section a {
+    color: #b0b0b0;
+    text-decoration: none;
+    margin-bottom: 0.5rem;
+    display: block;
+}
+
+.footer-section a:hover {
+    color: #e67e22;
+}
+
+.footer-section ul {
+    list-style: none;
+}
+
+.copyright {
+    text-align: center;
+    padding: 1.5rem 0;
+    border-top: 1px solid #333;
+    color: #b0b0b0;
+    font-size: 0.9rem;
+}
+
+/* Адаптивность */
+@media (max-width: 768px) {
+    .logo h1 {
+        font-size: 2rem;
+    }
+    
+    .main-nav ul {
+        gap: 0.5rem;
+    }
+    
+    .main-nav a {
+        padding: 0.6rem 1rem;
+        font-size: 0.9rem;
+    }
+    
+    .hero h2 {
+        font-size: 2rem;
+    }
+    
+    .hero p {
+        font-size: 1.1rem;
+    }
+}
+/* Стили для админ-панели */
+.admin-container {
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.admin-card {
+    background: rgba(45, 45, 45, 0.9);
+    border: 1px solid #444;
+    border-radius: 15px;
+    padding: 2rem;
+    margin-bottom: 2rem;
+    backdrop-filter: blur(10px);
+}
+
+.form-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1rem;
+}
+
+.services-list, .parts-list, .vacancies-list, .bookings-list {
+    margin-top: 1rem;
+}
+
+.service-item, .part-item, .vacancy-item, .booking-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: rgba(255,255,255,0.05);
+    padding: 1.5rem;
+    border-radius: 10px;
+    margin-bottom: 1rem;
+    border-left: 4px solid #e67e22;
+}
+
+.service-info h3, .part-info h3, .vacancy-info h3, .booking-info h3 {
+    color: #e67e22;
+    margin-bottom: 0.5rem;
+}
+
+.service-meta, .part-meta, .vacancy-meta, .booking-meta {
+    display: flex;
+    gap: 1rem;
+    margin-top: 0.5rem;
+    flex-wrap: wrap;
+}
+
+.price, .salary {
+    color: #27ae60;
+    font-weight: bold;
+}
+
+.duration, .category {
+    color: #3498db;
+}
+
+.status-new {
+    color: #f39c12;
+    font-weight: bold;
+}
+
+.status-confirmed {
+    color: #27ae60;
+    font-weight: bold;
+}
+
+.status-completed {
+    color: #7f8c8d;
+    font-weight: bold;
+}
+
+.service-actions, .part-actions, .vacancy-actions, .booking-actions {
+    display: flex;
+    gap: 0.5rem;
+}
+
+.delete-btn {
+    background: #e74c3c;
+    color: white;
+    padding: 0.5rem 1rem;
+    border-radius: 5px;
+    text-decoration: none;
+    font-size: 0.9rem;
+    transition: all 0.3s ease;
+}
+
+.delete-btn:hover {
+    background: #c0392b;
+    transform: translateY(-2px);
+}
+
+.toggle-btn {
+    background: #3498db;
+    color: white;
+    padding: 0.5rem 1rem;
+    border-radius: 5px;
+    text-decoration: none;
+    font-size: 0.9rem;
+    transition: all 0.3s ease;
+}
+
+.toggle-btn:hover {
+    background: #2980b9;
+    transform: translateY(-2px);
+}
+
+.admin-form {
+    margin-top: 1rem;
+}
+
+.admin-stats {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 1rem;
+    margin-bottom: 2rem;
+}
+
+.stat-card {
+    background: linear-gradient(135deg, #e67e22, #d35400);
+    padding: 1.5rem;
+    border-radius: 10px;
+    text-align: center;
+    color: white;
+}
+
+.stat-number {
+    font-size: 2rem;
+    font-weight: bold;
+    display: block;
+}
+
+.stat-label {
+    font-size: 0.9rem;
+    opacity: 0.9;
+}
+.status-buttons {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+.status-buttons a {
+    display: block;
+    padding: 0.5rem 1rem;
+    background: rgba(255,255,255,0.1);
+    border-radius: 5px;
+    text-decoration: none;
+    text-align: center;
+    transition: all 0.3s ease;
+    border: 1px solid transparent;
+}
+
+.status-buttons a:hover {
+    background: rgba(255,255,255,0.2);
+    transform: translateY(-2px);
+}
+
+.status-buttons a.active {
+    background: #e67e22;
+    color: white;
+    border-color: #e67e22;
+}
+
+.booking-meta {
+    display: flex;
+    flex-direction: column;
+    gap: 0.3rem;
+}
+
+.booking-date {
+    margin-top: 0.5rem;
+    padding-top: 0.5rem;
+    border-top: 1px solid rgba(255,255,255,0.1);
+}
+
+.no-bookings {
+    text-align: center;
+    padding: 3rem;
+    color: #95a5a6;
+    font-size: 1.2rem;
+}
+.booking-container {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.booking-form-container {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 2rem;
+    margin-top: 2rem;
+}
+
+.booking-form-card, .booking-info-card {
+    background: rgba(45, 45, 45, 0.9);
+    border: 1px solid #444;
+    border-radius: 15px;
+    padding: 2rem;
+    backdrop-filter: blur(10px);
+}
+
+.info-list {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+.info-item h3 {
+    color: #e67e22;
+    margin-bottom: 0.5rem;
+}
+
+.info-item p {
+    margin: 0.3rem 0;
+    color: #b0b0b0;
+}
+
+.cta-button.large {
+    padding: 1rem 2rem;
+    font-size: 1.1rem;
+    width: 100%;
+}
+/* Стили для страницы контактов */
+.contact-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 3rem;
+}
+
+.contact-items {
+    display: grid;
+    gap: 1.5rem;
+    margin-top: 1.5rem;
+}
+
+.contact-item {
+    display: flex;
+    align-items: start;
+    gap: 1rem;
+}
+
+.contact-icon {
+    color: white;
+    padding: 0.8rem;
+    border-radius: 50%;
+    font-size: 1.2rem;
+    min-width: 50px;
+    text-align: center;
+}
+
+.contact-icon.address {
+    background: #e67e22;
+}
+
+.contact-icon.phone {
+    background: #27ae60;
+}
+
+.contact-icon.hours {
+    background: #3498db;
+}
+
+.contact-icon.instagram {
+    background: linear-gradient(135deg, #E4405F, #C13584);
+}
+
+.contact-item h3 {
+    color: inherit;
+    margin: 0 0 0.3rem 0;
+    font-size: 1.1rem;
+}
+
+.contact-item p {
+    color: #e0e0e0;
+    margin: 0;
+}
+
+.instagram-link {
+    color: #e0e0e0;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 1.1rem;
+    display: block;
+}
+
+.instagram-link:hover {
+    color: #E4405F;
+}
+
+.instagram-sub {
+    color: #b0b0b0;
+    margin: 0.2rem 0 0 0;
+    font-size: 0.9rem;
+}
+
+.location-info {
+    margin-top: 2rem;
+    padding: 1.5rem;
+    background: rgba(52, 152, 219, 0.1);
+    border-radius: 10px;
+    border-left: 4px solid #3498db;
+}
+
+.location-info h3 {
+    color: #3498db;
+    margin-top: 0;
+}
+
+.location-info p {
+    color: #e0e0e0;
+    margin-bottom: 0.5rem;
+}
+
+.form-description {
+    color: #b0b0b0;
+    margin-bottom: 1.5rem;
+}
+
+.cta-button.full-width {
+    width: 100%;
+    padding: 1rem;
+}
